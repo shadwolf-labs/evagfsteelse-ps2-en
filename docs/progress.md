@@ -123,3 +123,8 @@
 - Release patch rebuilt with the timing fix: release/...English.v1.0.xdelta (74.85 MB); applied to the Redump image
   it gives the translated disc: 1,880,031,232 bytes, CRC32 BD309DA2, MD5 b6ab59722c15a92371a8dffa389e6f55
   (checked by release.py). Replaces the earlier v1.0 build (CRC32 0BB83672), which was never published.
+- RELEASED 2026-12-22: github.com/shadwolf-labs/evagfsteelse-ps2-en, release v1.0 (xdelta + README.txt; the
+  downloaded patch is byte-identical to release/). Cleaned up as the user asked: work/, out/, all test captures,
+  old save states (they held the old program) and __pycache__ deleted. Kept: test_j.iso (patched game), the
+  original image, release/, script/, screenshots/, docs, tools, the private PCSX2 copy with state 7 (title,
+  this build). To rebuild later: tools/disc_extract etc. recreate work/ from the original image (NOTES.md).
