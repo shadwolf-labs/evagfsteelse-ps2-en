@@ -1,0 +1,255 @@
+# Staff credits of the ending (ava041): the pictures p_staf*.bmp stacked into strips (tools/creditblocks.py
+# finds the text blocks; work/credits/*.png show them numbered). group <TAB> block numbers <TAB> align (blank =
+# auto: left column right-aligned in the cast, centred elsewhere; right column left-aligned; ^ = centred heading)
+# <TAB> Japanese <TAB> English ('|' = line break) <TAB> note. Wording and romanisation as the PS1 project's
+# credits.tsv where the same person appears; "(?)" in the note = reading not certain.
+cast	0	^	キャスト	Cast
+cast	1		碇シンジ	Shinji Ikari
+cast	2		緒方恵美	Megumi Ogata
+cast	3		霧島マナ	Mana Kirishima
+cast	4		林原めぐみ	Megumi Hayashibara
+cast	5		葛城ミサト	Misato Katsuragi
+cast	6		三石琴乃	Kotono Mitsuishi
+cast	7		綾波レイ	Rei Ayanami
+cast	8		林原めぐみ	Megumi Hayashibara
+cast	9		惣流・アスカ・ラングレー	Asuka Langley Soryu
+cast	10		宮村優子	Yuko Miyamura
+cast	11		赤木リツコ	Ritsuko Akagi
+cast	12		山口由里子	Yuriko Yamaguchi
+cast	13		碇ゲンドウ	Gendo Ikari
+cast	14		立木文彦	Fumihiko Tachiki
+cast	15		冬月コウゾウ	Kozo Fuyutsuki
+cast	16		清川元夢	Motomu Kiyokawa
+cast	17		加持リョウジ	Ryoji Kaji
+cast	18		山寺宏一	Koichi Yamadera
+cast	19		日向マコト	Makoto Hyuga
+cast	20		結城比呂	Hiro Yuki
+cast	21		伊吹マヤ	Maya Ibuki
+cast	22		長沢美樹	Miki Nagasawa
+cast	23		青葉シゲル	Shigeru Aoba
+cast	24		子安武人	Takehito Koyasu
+cast	25		鈴原トウジ	Toji Suzuhara
+cast	26		関智一	Tomokazu Seki
+cast	27		相田ケンスケ	Kensuke Aida
+cast	28		岩永哲哉	Tetsuya Iwanaga
+cast	29		洞木ヒカリ	Hikari Horaki
+cast	30		岩男潤子	Junko Iwao
+cast	31		老教師	Old Teacher
+cast	32		丸山詠二	Eiji Maruyama
+cast	33		ムサシ	Musashi
+cast	34		結城比呂	Hiro Yuki
+cast	35		ケイタ	Keita
+cast	36		岩永哲哉	Tetsuya Iwanaga
+cast	37		BigAppleダイナー徳さん	Toku, Big Apple Diner
+cast	38		清川元夢	Motomu Kiyokawa
+cast	39		BigAppleダイナー徳さん(新作)	Toku, Big Apple Diner (new scenes)
+cast	40		立木文彦	Fumihiko Tachiki
+cast	41		戦車隊隊長	Tank Commander
+cast	42		丸山詠二	Eiji Maruyama
+cast	43		戦車隊隊員	Tank Crewman
+cast	44		山寺宏一	Koichi Yamadera
+cast	45		黒服A	Man in Black A
+cast	46		岩永哲哉	Tetsuya Iwanaga
+cast	47		黒服B	Man in Black B
+cast	48		結城比呂	Hiro Yuki
+cast	49		兵隊	Soldier
+cast	50		山寺宏一	Koichi Yamadera
+cast	51		鉄道公安員	Railway Police Officer
+cast	52		岩永哲哉	Tetsuya Iwanaga
+cast	53		漁師	Fisherman
+cast	54		丸山詠二	Eiji Maruyama
+cast	55		TVの男	Man on TV
+cast	56		結城比呂	Hiro Yuki
+cast	57		TVの女	Woman on TV
+cast	58		長沢美樹	Miki Nagasawa
+art	0		キャラクターデザイン	Character Design
+art	1		貞本義行	Yoshiyuki Sadamoto
+art	2		メカニックデザイン	Mechanical Design
+art	3		山下いくと	Ikuto Yamashita
+ps2	0,1	^	鋼鉄のガールフレンド 特別編	Girlfriend of Steel Special Edition
+ps2	2	^	"PlayStation 2"版スタッフ	"PlayStation 2" Version Staff
+ps2	3		作画監督	Animation Director
+ps2	4		志田ただし	Tadashi Shida
+ps2	5,6		原画	Key Animation
+ps2	7		馬巳家林果 西田美弥子 春日香 NEOX	Rinka Mamiya|Miyako Nishida|Kaori Kasuga|NEOX	馬巳家林果 (?) probably a pen name
+ps2	8		動画検査	In-between Check
+ps2	9,10		大島明子	Akiko Oshima
+ps2	11		色彩設計	Color Design
+ps2	12		勝野寛史	Hiroshi Katsuno	(?)
+ps2	13		仕上げ	Ink & Paint
+ps2	14		目黒久美子	Kumiko Meguro
+ps2	15,16		長岡多希子	Takiko Nagaoka	(?)
+ps2	17		千葉賢二	Kenji Chiba
+ps2	18		美術監督	Art Director
+ps2	19		石渡俊和	Toshikazu Ishiwata	(?)
+ps2	20		制作デスク	Production Desk
+ps2	21		吉野広教	Hironori Yoshino	(?)
+ps2	22		アニメーション制作	Animation Production
+ps2	23		株式会社ポイントピクチャーズ	Point Pictures Co., Ltd.
+ps2	24		音声演出	Voice Director
+ps2	25		田中英行	Hideyuki Tanaka
+ps2	26		調整（ミキサー）	Mixing Engineer
+ps2	27		神保直史	Naofumi Jinbo	(?)
+ps2	28		スタジオ	Studio
+ps2	29		ＤＯＡ	DOA
+ps2	30		キャスティング協力	Casting Assistance
+ps2	31,32		遠山恵（大沢事務所）	Megumi Toyama|(Ozawa Office)	(?)
+ps2	33		音響制作	Sound Production
+ps2	34		ＡＵＤＩＯ・タナカ	Audio Tanaka
+ps2	35		5.1ch音響制作	5.1ch Sound Production
+ps2	37		サラウンドエンジニア／サラウンドエフェクト	Surround Engineer /|Surround Effects
+ps2	38,39		森祐紀	Yuki Mori	(?)
+ps2	40		演出/絵コンテ/CG監修	Direction / Storyboards /|CG Supervision
+ps2	41		井の頭男	Inokashira Otoko	(?) pen name
+ps2	42		3DCGアニメーション制作	3DCG Animation Production
+ps2	43		株式会社デジタルゼロ	Digital Zero Co., Ltd.
+ps2	44		3DCGディレクター	3DCG Directors
+ps2	45		山郷泰宏	Yasuhiro Yamago	(?)
+ps2	46		富田和仙	Kazunori Tomita	(?)
+ps2	47		3DCGモデル製作	3DCG Modeling
+ps2	48		桑谷貴志	Takashi Kuwatani	(?)
+ps2	49		山岸一磨	Kazuma Yamagishi
+ps2	50		3DCG製作進行	3DCG Production|Coordinator
+ps2	51		平尾朋博	Tomohiro Hirao
+ps2	52		グラフィック	Graphics
+ps2	53,54		竹内里夫	Satoo Takeuchi	(?)
+ps2	55,56		高山晃	Akira Takayama
+ps2	57,58		井浦啓二	Keiji Iura
+ps2	59,60		佐藤康之	Yasuyuki Sato
+ps2	61,62		高垣守利	Moritoshi Takagaki	(?)
+ps2	63		ディレクター	Director
+ps2	64,65		磯部一郎	Ichiro Isobe
+ps2	66		プログラム開発	Program Development
+ps2	67		株式会社タムタム	Tamtam Co., Ltd.
+ps2	68		有限会社ワンド	Wand Ltd.
+ps2	69		プログラム	Programming
+ps2	70,71		金尾淳 白坂善典	Jun Kanao|Yoshinori Shirasaka	(?) as PS1 for Kanao
+ps2	72		パッケージデザイン	Package Design
+ps2	73		長沢靖英	Yasuhide Nagasawa	(?)
+ps2	74,75		広報	Publicity
+ps2	76		清道孝行	Takayuki Kiyomichi	(?)
+ps2	77		デバッグ	Debugging
+ps2	78		森広亮彦	Akihiko Morihiro	(?)
+ps2	79		菊地祐也	Yuya Kikuchi
+ps2	80		片柳直樹	Naoki Katayanagi
+ps2	81,82	^	協力	In Cooperation With
+ps2	83	^	ドルビーラボラトリーズインターナショナルサービスインク日本支社	Dolby Laboratories International Services Inc., Japan Branch
+ps2	84,85	^	株式会社ＣＲＩ・ミドルウェア	CRI Middleware Co., Ltd.
+ps2	86		システムプランナー	System Planner
+ps2	87		諏訪元	Hajime Suwa	(?)
+ps2	88		プロダクトマネージャー	Product Manager
+ps2	89		柳沢貴彦	Takahiko Yanagisawa
+ps2	90		プロデューサー	Producer
+ps2	91		照山茂行	Shigeyuki Teruyama	(?)
+ps2	92		監督・脚本	Director / Script
+ps2	93		橋本立郎	Ritsuo Hashimoto
+ps2	94		企画・製作	Planning &|Production
+ps2	95		株式会社ジェネックス 株式会社サイバーフロント	Genex Co., Ltd.|CyberFront Corporation
+prod	0	^	鋼鉄のガールフレンド	Girlfriend of Steel
+prod	1	^	本編スタッフ	Main Staff
+prod	2		作画監督 グラフィック監修	Animation Director|Graphics Supervisor
+prod	3		平松禎史	Tadashi Hiramatsu
+prod	4,5		美術	Art
+prod	6		菅原聖二	Seiji Sugawara
+prod	7,8		原画	Key Animation
+prod	9		数井浩子	Hiroko Kazui
+prod	10		佐藤和巳	Kazumi Sato
+prod	11		華房泰堂	Taido Hanafusa	(?)
+prod	12		岡田和久	Kazuhisa Okada
+prod	13		澁谷大毅	Daiki Shibuya	(?)
+prod	14		入江健司	Kenji Irie
+prod	15		砂田茂樹	Shigeki Sunada	(?)
+prod	16		守岡英行	Hideyuki Morioka
+prod	17		古川尚哉	Naoya Furukawa	(?)
+prod	18		今石洋之	Hiroyuki Imaishi
+prod	19		芳垣祐介	Yusuke Yoshigaki	(?)
+prod	20		吉成曜	Yo Yoshinari
+prod	21,22		動画	In-between Animation
+prod	23		高村和宏	Kazuhiro Takamura
+prod	24		佐伯昭志	Shoji Saeki
+prod	25		高田小知代	Sachiyo Takada	(?)
+prod	26		中村佳史	Yoshifumi Nakamura	(?)
+prod	27		日高真由美	Mayumi Hidaka
+prod	28		宮本由紀子	Yukiko Miyamoto
+prod	29		流田健二	Kenji Nagareda	(?)
+prod	30		秋葉奈美恵	Namie Akiba	(?)
+prod	31		及川啓	Kei Oikawa	(?)
+prod	32		片山義夫	Yoshio Katayama
+prod	33		甲木裕	Yutaka Kogi	(?)
+prod	34		玄馬宣彦	Nobuhiko Genma
+prod	35		斉藤剛	Tsuyoshi Saito	(?)
+prod	36		佐々木世子也	Yoshiya Sasaki	(?)
+prod	37		鈴木孝典	Takanori Suzuki
+prod	38		武井努	Tsutomu Takei
+prod	39		長谷川由佳	Yuka Hasegawa
+prod	40		兵藤恭子	Kyoko Hyodo
+prod	41		ガイナックス	GAINAX
+prod	42		スタジオディーン	Studio Deen
+prod	43		A・I・C	A.I.C.
+pro2	0		メカニック設定	Mechanical Settings
+pro2	1		オギ・ミツム	Mitsumu Ogi	(?)
+pro2	2		絵コンテ	Storyboards
+pro2	3		橋本立郎 平松禎史	Ritsuo Hashimoto|Tadashi Hiramatsu
+pro2	4		バンク指定協力	Stock Footage Selection
+pro2	5		大塚雅彦	Masahiko Otsuka
+cg	0		コンピュータ・グラフィック	Computer Graphics
+cg	1		岩見英明	Hideaki Iwami
+cg	2		松岡哲生	Tetsuo Matsuoka
+cg	3		吉木正行	Masayuki Yoshiki	(?)
+cg	4		富田久義	Hisayoshi Tomita	(?)
+cg	5		山田シンジ	Shinji Yamada
+cg	6		（株）スティングレイ	Stingray Co., Ltd.
+cg	7		色指定	Color Design
+cg	8		岩見英明	Hideaki Iwami
+cg	9		フレームデザイン	Frame Design
+cg	10,11		玉谷純	Jun Tamaya	(?)
+cg	12		江田恵一	Keiichi Eda
+cg	13		川端美智子	Michiko Kawabata
+cg	14		（有）ナインライブス	Nine Lives Ltd.
+cg	15		風景写真	Landscape Photos
+cg	16		茂比一星人	Ichiseijin Mohi	(?) probably a pen name
+cg	17		写真スキャニング	Photo Scanning
+cg	18		外山昌平	Shohei Toyama
+cg	19		濱田靖之	Yasuyuki Hamada
+cg	21		アドミニストレーター	Administrator
+cg	22		冨田孝男	Takao Tomita
+cg	23		フリーデザイン（株）	Free Design Co., Ltd.
+sond	0,1		音楽	Music
+sond	2		鷺巣詩郎	Shiro Sagisu
+sond	3		『予感』	"Premonition"	ending song
+sond	4	l18	作詞 及川眠子 作曲・編曲 大森俊之 歌 高橋洋子	Lyrics: Neko Oikawa|Music & Arrangement: Toshiyuki Omori|Vocals: Yoko Takahashi
+sond	5		録音監督	Recording Director
+sond	6		田中英行	Hideyuki Tanaka
+sond	7		効果音	Sound Effects
+sond	8	c	（株）アニメサウンドプロダクション 野口透	Anime Sound Production|Toru Noguchi
+sond	9,10		音響	Sound
+sond	11		藤原森児	Shinji Fujiwara	(?)
+sond	12		録音調整	Recording Engineer
+sond	13	c	小原吉男 （株）オーディオタナカ	Yoshio Obara|Audio Tanaka Co., Ltd.
+sond	14		スタジオ	Studio
+sond	15		タバック	Tavac
+sond	16		キャスティング	Casting
+sond	17	c	（株）アーツビジョン 好永伸恵	Arts Vision Co., Ltd.|Nobue Yoshinaga	(?)
+prip	0		制作デスク	Production Desk
+prip	1		安藤健	Ken Ando	(?)
+prip	2		制作進行	Production Coordinators
+prip	3		久保紀之	Noriyuki Kubo
+prip	4		森俊浩	Toshihiro Mori
+prip	5		進行・タイムチェック	Coordination / Time Check
+prip	6		小林信彦	Nobuhiko Kobayashi
+prip	7		ソフトウェア検査	Software Testing
+prip	8		中丸知美	Tomomi Nakamaru
+prip	9		パッケージデザイン	Package Design
+prip	10		神村典子	Noriko Kamimura
+prip	11		浅川友里恵	Yurie Asakawa
+prip	12,13		広報	Publicity
+prip	14		加藤剛	Tsuyoshi Kato	(?)
+anno	0		TVシリーズ監督	TV Series Director
+anno	1		庵野秀明	Hideaki Anno
+take	0		プロデューサー	Producer
+take	1		武田康廣	Yasuhiro Takeda
+hasi	0		監督・脚本	Director / Script
+hasi	1		橋本立郎	Ritsuo Hashimoto
+copy	0		企画・原作・制作	Planning, Original Work|& Production
+copy	1		ガイナックス	GAINAX
+copy	2	l	(C) GAINAX／Project Eva.・テレビ東京	© GAINAX / Project Eva. · TV Tokyo

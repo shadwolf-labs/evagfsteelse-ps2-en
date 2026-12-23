@@ -1,0 +1,69 @@
+# Move / choice labels (pictures txt_move.bmp, txt_sel.bmp; rectangles from the program, tools/spritetab.py).
+# Japanese (as in the program) <TAB> English. Wording from the PS1 Girlfriend of Steel (script/en/choices.tsv there) where it exists.
+廊下	Hallway
+教室	Classroom
+屋上	Rooftop
+玄関	Entrance
+図書室	Library
+下駄箱	Shoe lockers
+家庭科室	Home ec room
+ロビー	Lobby
+トイレ	Restroom
+ＩＣＵ	ICU
+Ｌー１	L-1
+Ｌー２	L-2
+Ｌー３	L-3
+Ｌー４	L-4
+Ａー１通路	A-1 Corridor
+Ｂー１通路	B-1 Corridor
+Ｂー２通路	B-2 Corridor
+Ｃー１通路	C-1 Corridor
+Ｃー２通路	C-2 Corridor
+Ｄー５区画	Block D-5
+Ｇー４通路	G-4 Corridor
+零号機ケイジ	Unit-00 Cage
+初号機ケイジ	Unit-01 Cage
+弐号機ケイジ	Unit-02 Cage
+待機用詰所	Pilot standby room
+西	West
+東	East
+南	South
+北	North
+テニスコート裏	Behind the tennis courts
+自動販売機コーナー	Vending machines
+男子ロッカールーム	Boys' locker room
+中央作戦司令室	Central Command Room
+ジオフロント・ゲート	GeoFront Gate
+Ｅー１エスカレーター	E-1 Escalator
+Ｖー１エレベーター	V-1 Elevator
+Ｌー２エレベーターホール	L-2 Elevator Hall
+Ｌー３エレベーターホール	L-3 Elevator Hall
+Ｌー４エレベーターホール	L-4 Elevator Hall
+続ける	Continue
+やっぱりセーブしてから	Save first
+ミサトさんに相談	Talk to Misato
+リツコさんに相談	Talk to Ritsuko
+加持さんに相談	Talk to Mr. Kaji
+アスカに相談	Talk to Asuka
+加持リョウジさ～ん	Ryoji Kaji~!
+青葉シゲルさ～ん	Shigeru Aoba~!
+碇シンジく～ん	Shinji Ikari~!
+初めはおとぎの国の海賊船	First, the Fairyland Pirate Ship
+初めは駒ヶ岳山頂	First, the top of Mt. Komagatake
+初めは湯本温泉街	First, the Yumoto hot springs
+おとぎの国の海賊船	Fairyland Pirate Ship
+湯本温泉街	Yumoto hot springs
+駒ヶ岳山頂	Mt. Komagatake
+湯本温泉街のあと、最後は、	After the hot springs, last...
+駒ヶ岳山頂ときて、最後は、	Then Komagatake, and last...
+湯本温泉街とくれば、最後は、	Then the hot springs, and last...
+おとぎの国の海賊船、最後は、	Then the pirate ship, and last...
+ミサトさんやアスカの事を考えると	When I think of Misato and Asuka...
+いや、霧島さんの気持ちも考えないと	No, Kirishima's feelings matter too.
+加持さんに相談してみようか・・・	Maybe I'll ask Mr. Kaji for advice...
+アスカのことが気になる	I'm worried about Asuka.
+マナのことが・・・	Mana...
+たとえば、外へ出るか？	Go outside?
+あるいは、屋上へ行くか？	Or go up to the roof?
+はたまた、トイレに隠れる？	Or hide in the restroom?
+僕はもうダメだ・・・	I can't take any more...

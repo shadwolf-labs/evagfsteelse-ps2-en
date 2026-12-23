@@ -1,0 +1,66 @@
+# System / memory card messages: record number in the program's message table (address 0x232c60, 20 bytes each:
+# x, y, w, h, picture 0=mes_00 1=mes_01 2..6=mmes_02..06) <TAB> Japanese (as in the picture) <TAB> English
+# ('|' = line break). Records 59-86 are an older layout that does not match the pictures (not used).
+0	システムの設定を終了します。LEVEL1の設定（画面対比、ビデオ出力、画面位置調整、サウンド）はゲーム中に変更できませんがよろしいですか？	Leaving the system settings. LEVEL 1 settings (Aspect Ratio, Video Output, Screen Position, Sound) cannot be changed during the game. Is that OK?
+1	システムの設定を終了します。サブメニュー画面に戻ってよろしいですか？	Leaving the system settings.|Return to the sub menu?
+2	お使いのテレビによっては、プログレッシブモードに切り替えると画面が正常に表示されない場合がありますが、10秒後に元の画面表示モードに戻ります。	Depending on your TV, the picture may not display correctly in progressive mode. If so, the previous display mode returns after 10 seconds.
+3	プログレッシブモードで表示しています。この画面表示モードでよろしいですか？（応答が無い場合は10秒後に元の画面モードに戻ります。）	Now displaying in progressive mode.|Keep this display mode?|(With no answer, the previous mode returns in 10 seconds.)
+4	シーン再生を開始してよろしいですか？	Start Scene Replay?
+7	ゲームをやめてタイトルに戻りますか？	Quit the game and return to the title screen?
+8	システムデータをセーブしますか？	Save the system data?
+9	本当にセーブしなくてもよろしいですか？	Are you sure you don't want to save?
+10	メモリーカード（PS2）をチェックしています。メモリーカード（PS2）を抜かないで下さい。	Checking the memory card (PS2).|Do not remove the memory card (PS2).
+11	メモリーカード（PS2）がMEMORY CARD差込口1に挿入されていません。もう一度チェックしますか？	There is no memory card (PS2) in MEMORY CARD slot 1.|Check again?
+12	ロードを中止します。本当に中止してもいいですか？	Loading will be cancelled.|Are you sure?
+13	セーブを中止します。本当に中止してもいいですか？	Saving will be cancelled.|Are you sure?
+14	本当に中止してもよろしいですか？	Are you sure you want to cancel?
+15	セーブを続けますか？	Continue saving?
+16	システムデータをセーブ中です。メモリーカード（PS2）を抜かないで下さい。	Saving system data.|Do not remove the memory card (PS2).
+17	ゲームデータとシステムデータをセーブ中です。メモリーカード（PS2）を抜かないで下さい。	Saving game data and system data.|Do not remove the memory card (PS2).
+18	メモリーカード（PS2）を抜かないで下さい。	Do not remove the memory card (PS2).
+19	セーブが完了しました。	Save complete.
+20	セーブに失敗しました。	Save failed.
+21	メモリーカード（PS2）をチェックしています。メモリーカード（PS2）を抜かないで下さい。	Checking the memory card (PS2).|Do not remove the memory card (PS2).
+22	MEMORY CARD差込口1のメモリーカード（PS2）がフォーマットされていません。フォーマットしますか？	The memory card (PS2) in MEMORY CARD slot 1 is not formatted.|Format it?
+23	フォーマット中です。メモリーカード（PS2）を抜かないで下さい。	Formatting.|Do not remove the memory card (PS2).
+24	メモリーカード（PS2）のフォーマットに失敗しました。	Formatting the memory card (PS2) failed.
+25	メモリーカード（PS2）のフォーマットが終了しました。	The memory card (PS2) has been formatted.
+26	破損している本タイトルのシステムデータとゲームデータが見つかりました。上書きしてもよろしいですか？	Damaged system data and game data for this game were found.|Overwrite them?
+27	本タイトルのセーブデータが見つかりません。新しく作成してもよろしいですか？	No save data for this game was found.|Create new save data?
+28	本当にセーブしなくてもよろしいですか？	Are you sure you don't want to save?
+29	MEMORY CARD差込口1のメモリーカード（PS2）の空き容量が不足しています。本タイトルのシステムデータとゲームデータをセーブするには60KB以上の空き容量が必要です。	There is not enough free space on the memory card (PS2) in MEMORY CARD slot 1. At least 60 KB of free space is needed to save this game's system data and game data.
+30	このままでは、セーブ出来ません。	The game cannot be saved.
+31	メモリーカード（PS2）をチェックしています。メモリーカード（PS2）を抜かないで下さい。	Checking the memory card (PS2).|Do not remove the memory card (PS2).
+32	本タイトルのゲームデータが見つかりません。	No game data for this game was found.
+33	ロードを続けますか？	Continue loading?
+34	本タイトルのゲームデータが見つかりません。	No game data for this game was found.
+35	ロードに失敗しました。	Loading failed.
+36	本タイトルのゲームデータとシステムデータが破損しています。もう一度チェックしますか？	This game's game data and system data are damaged.|Check again?
+37	ロードを続けますか？	Continue loading?
+38	もう一度チェックしますか？	Check again?
+39	中断したセーブデータがメモリーカード（PS2）に見つかりません。もう一度チェックしますか？	No suspend data was found on the memory card (PS2).|Check again?
+40	もう一度チェックしますか？	Check again?
+41	ロードが終了しました。	Loading complete.
+42	すでにセーブされたゲームデータがあります。上書きしますか？	Saved game data already exists.|Overwrite it?
+43	すでにセーブされたゲームデータがあります。上書きしますか？	Saved game data already exists.|Overwrite it?
+44	ゲームデータを読み込み中です。メモリーカード（PS2）を抜かないで下さい。	Loading game data.|Do not remove the memory card (PS2).
+45	ロードが終了しました。	Loading complete.
+46	クイックセーブしました。	Quick save complete.
+47	メモリーカード（PS2）がMEMORY CARD差込口1に挿入されていません。	There is no memory card (PS2) in MEMORY CARD slot 1.
+48	本タイトルのシステムデータとゲームデータをセーブするには60KB以上の空き容量が必要です。	At least 60 KB of free space is needed to save this game's system data and game data.
+49	本タイトルのシステムデータが破損しています。	This game's system data is damaged.
+50	本タイトルのシステムデータが見つかりませんでした。	No system data for this game was found.
+51	このままゲームを始めますか？	Start the game anyway?
+52	本タイトルのシステムデータが見つかりませんでした。このままゲームを始めますか？	No system data for this game was found.|Start the game anyway?
+53	MEMORY CARD差込口1のメモリーカード（PS2）の空き容量が不足しています。本タイトルのシステムデータとゲームデータをセーブするには60KB以上の空き容量が必要です。	There is not enough free space on the memory card (PS2) in MEMORY CARD slot 1. At least 60 KB of free space is needed to save this game's system data and game data.
+54	もう一度チェックしますか？	Check again?
+55	システムデータを読み込みました。	System data loaded.
+56	メモリーカード（PS2）がフォーマットされていません。	The memory card (PS2) is not formatted.
+57	メモリーカード（PS2）がMEMORY CARD差込口1に挿入されていません。	There is no memory card (PS2) in MEMORY CARD slot 1.
+58	アイコンを選択して下さい	Please select an icon.
+# Lines in the pictures that no record of the table points at (translated anyway, in case the game shows them):
+# +picture,x,y,w,h
++3,0,280,448,64	メモリーカード（PS2）の空き容量が不足しています。システムデータとゲームデータをセーブするには60KB以上の空き容量が必要です。	There is not enough free space on the memory card (PS2). At least 60 KB of free space is needed to save the system data and game data.
++5,0,24,448,22	もう一度チェックしますか？	Check again?
++5,0,368,448,64	メモリーカード（PS2）の空き容量が不足しています。システムデータとゲームデータをセーブするには60KB以上の空き容量が必要です。	There is not enough free space on the memory card (PS2). At least 60 KB of free space is needed to save the system data and game data.
++6,0,0,448,24	アイコンを選択して下さい	Please select an icon.
