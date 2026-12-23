@@ -79,3 +79,47 @@
   home. It could be redrawn in English handwriting if wanted. Recommendation: translate it in both projects'
   style only if you'd like - it's a nice touch, not needed for the story.
 
+## 2026-12-22 (evening) - release prepared; subtitle timing report from the user
+- Release prepared, not published: patch v1.0 in release/ (74.85 MB, applies to the Redump image -> CRC32
+  0BB83672 / MD5 2819ecfcd25d25d4c8138f9efe186849), README v1.0, local git repo with one commit (not pushed).
+  Waiting: README screenshots, then push to github.com/shadwolf-labs/evagfsteelse-ps2-en + release + cleanup.
+- User: in the walk (player-controlled) parts the subtitles are "not always timed with the line delivery".
+  Checked:
+  - Timed events play one voice track (BINDADX) and switch pictures at %timer.wait marks (1/100 s, counted from
+    %timer.start or %timer.start=N). Our patch changes only pictures, never these marks.
+  - tools/voicetiming.py + voicealign.py: Whisper large-v3 word times on all 313 tracks vs the marks: in
+    game01-game19c the subtitle is scripted ~0.1-0.2 s after the voice starts; a few lines 1-2 s off (mostly in
+    the long ja003 sc008 / ja001 sa005-sa010 talks, not walk parts).
+  - tools/subsync.py on PCSX2 video captures (run.py key:V): game01's first event in sync on screen (voice 8.62 s,
+    subtitle ~8.7 s; 2nd line voice 12.34 s, subtitle ~12.0 s), also when Circle is pressed during a line.
+  - Not reproduced at first (game01 is in sync). The user then pinned it down: the classroom (ava021b).
+
+
+## 2026-12-22 (night) - subtitle timing fixed (DECISIONS 12)
+- Finished: found the cause in the program (the line clock starts before the voice really plays; worst when
+  music or pictures load at the same moment: classroom 0.77 s early, rooftop ~1.4 s early). tools/timerfix.py
+  patches the program (clock waits for the voice, 0.2 s head start) and switches off seven hand "time
+  corrections" in the scripts that only made sense with the old fault. In build.py. test_j.iso rebuilt.
+- Proof (PCSX2 captures, captures/rec10 + rec11, compared with rec4 / rec1 from before): ordinary lines show
+  within ~0.1 s of the planned times, e.g. rooftop 山よ spoken 14.99 s, shown 14.97 s (before 12.92 s).
+- Learned: a save state brings the OLD program back (code is in RAM) - boot fresh after a program change
+  (state 7 = title, made with this build). My first try did nothing because of a wrong address (0x2660e0 for
+  0x2560e0) - found with tools/clockprobe.py.
+- Didn't change: a line right after a background change or a face's first appearance is still 0.4-1 s late
+  (the game loads the picture first, as in the original). Could be pulled earlier per line in the scripts; not
+  done (it would also move the picture change earlier).
+- Next: the user re-checks the classroom; then rebuild the release patch (release.py v1.0), screenshots, push.
+- Checked for the user (read only, nothing changed there): does Girlfriend of Steel 2nd (PS2) have the same
+  fault? Its program is different: each line plays its own short voice clip (voice.play), the text appears at
+  once, and timer.wait N counts frames from where it is reached (command_timer_wait, ~N/96 s), not a clock
+  from the voice. Measured on its original disc in our private PCSX2 (captures/gos2): voices start 0.18-0.34 s
+  after being asked for, steady, also right after a music start (t1106 v01711); split lines' second pieces
+  show 0-0.5 s before their words (as the developers set the waits). -> not affected in practice; no fix needed.
+  The PS1 original streams sound and pictures together (AVA*.BND), so the fault can't happen there the same way
+  (not measured).
+- User checked the fixed timing in play: "looks great" -> release v1.0. README screenshots taken from this build
+  (screenshots/: title, menu, classroom, roof, exploring), README notes the timing fix. tools/review.py no
+  longer has the O (speed limit) and V (video) hotkeys during play - the user hit fast forward by accident.
+- Release patch rebuilt with the timing fix: release/...English.v1.0.xdelta (74.85 MB); applied to the Redump image
+  it gives the translated disc: 1,880,031,232 bytes, CRC32 BD309DA2, MD5 b6ab59722c15a92371a8dffa389e6f55
+  (checked by release.py). Replaces the earlier v1.0 build (CRC32 0BB83672), which was never published.

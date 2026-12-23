@@ -143,3 +143,24 @@ First survey 2026-12-20 (from the Claude app, scripts in tools/survey/).
 - Scene positions for checks: c106 near the start of ava026, c143t near the start of ava028 (scene jump, wait
   ~50 s), ce011bg about 70 lines into ja002 (every:1:420:Circle reaches it at ~250 s).
 
+
+## Script clock and voice start (2026-12-22, tools/timerfix.py)
+- Timed events: %sound.play=TRACK asks for the voice (CRI ADXT, channel 0: handle at *(*(0x2560e0)+8); status
+  byte at handle+1: 0 stop, 1 reading header, 2 preparing, 3 playing, 4 decode end, 5 play end, 6 error).
+  %timer.start[=N] sets the clock 0x321468 = N*[0x321500]/10 ([0x321500] = 0x62c = 1580 units per 0.1 s; the
+  clock counts RCNT0 ticks, 15,800 per second). %timer.wait=N waits until clock >= N*[0x321500]/10 (target in
+  0x321460). The runner (FUN_001a27b0, once per frame) adds the frame's tick count 0x321458 to the clock at
+  0x1a27f4-0x1a280c - the only place that moves it. A %timer.start inside an event restarts the clock there.
+- Script commands: name table at 0x1fed00 (12 bytes: 0, name pointer, number): timer.start 0x16, timer.wait
+  0x17, sound.play 0x1d. Scripts are compiled at load (FUN at 106953 in decomp.c) and run by the switch in
+  FUN_001a27b0 (decomp.c ~109814). sound.play -> FUN_001b1e90 -> FUN_00131cd0 -> ADXT_StartAfs (0x151710).
+- The fault: the voice reaches "playing" 0.2-1.5 s after %sound.play when music (%midi.play) or pictures load at
+  the same time (PCSX2 probe: status 1 for ~0.4 s, plus the first frame after a load can add ~0.85 s at once).
+  The clock ran meanwhile -> lines early (classroom 0.77 s, rooftop ~1.4 s).
+- Fix: hook 0x1a27f4 = jal 0x148028 (in ADXT_GetHdrInfo, never called): no clock step while the voice status is
+  1 or 2 (at most 180 frames in a row), 0.2 s head start when it starts. Lines then show at their marks
+  (+0..0.1 s), a line after a background change / first face 0.4-1 s later (picture load).
+- Save states keep the program in RAM: after a program change boot fresh (no state) and make new states.
+- Tools: tools/clockprobe.py (logs clock / wait / voice status through PINE while a scene plays), tools/lag.py
+  (where a voice track starts in a capture), tools/capsync.py (when subtitles appear), tools/ps2/mipsdis.py now
+  reads file offsets from the ELF header. PCSX2 video capture: sound and picture stay in step over 4 minutes.

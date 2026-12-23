@@ -53,6 +53,9 @@ def review_ini(text):
     for k, v in (("HideMainWindowWhenRunning", "false"), ("StartFullscreen", "false"),
                  ("PauseOnFocusLoss", "false"), ("ConfirmShutdown", "false")):
         text = re.sub(r"^%s = .*$" % k, "%s = %s" % (k, v), text, flags=re.M)
+    # no automation hotkeys while the user plays: O (speed limit off = fast forward) and V (video capture) are
+    # easy to hit by accident
+    text = re.sub(r"^(ToggleFrameLimit|ToggleVideoCapture) = .*\n", "", text, flags=re.M)
     return text
 
 

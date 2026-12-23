@@ -10,7 +10,12 @@ adds new scenes about the lives of the robot's young pilots.
 
 ## Screenshots
 
-SCREENSHOTS
+![Title screen](screenshots/title.png)
+![Title menu](screenshots/menu.png)
+![Dialogue in the classroom](screenshots/dialogue.png)
+![Dialogue on the school roof](screenshots/rooftop.png)
+![Dialogue while exploring](screenshots/explore_talk.png)
+![Look, Talk and Move](screenshots/explore.png)
 
 ## Translated
 
@@ -25,6 +30,9 @@ SCREENSHOTS
   the "New Weapon: Vertical Angel Catcher" caption.
 - Ending staff roll: all credits in English.
 - "Translation by shadwolf-labs" on the title screen.
+- Subtitle timing: in voiced scenes the game started timing its text before the voice had begun, so in some
+  scenes (the classroom, the school roof ...) every line showed up to a second and a half early. The text now
+  waits for the voice and appears as each line is spoken.
 
 Names and terms follow the ADV Films English release of the TV series: Shinji Ikari, Asuka Langley Soryu,
 Rei Ayanami, Misato Katsuragi, Ritsuko Akagi, Gendo Ikari, Kozo Fuyutsuki, Ryoji Kaji, Toji Suzuhara, Kensuke

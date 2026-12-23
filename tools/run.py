@@ -74,6 +74,8 @@ def main(argv):
                 assert len(b) <= 16
                 for i, c in enumerate(b):
                     p.pine.write8(0x246F08 + i, c)
+            elif kind == "key":                        # an emulator hotkey, e.g. key:V = start/stop video capture
+                p.key(arg)
             elif kind == "turbo":
                 p.key("O")
             else:

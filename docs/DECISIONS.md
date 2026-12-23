@@ -61,3 +61,18 @@ while working unattended go here, each with how to reverse it.
 
 - 2026-12-22, user: "ok to all" - confirmed DECISIONS 9 (no subtitles for menu voices / title calls), the credits
   readings marked "(?)" as they are, and "Tokyo-3 Junior High", "Block N", "The Tamezene".
+12. **Subtitle timing fix** (tools/timerfix.py, 2026-12-22, after the user's report "once you proceed to the
+   classroom they're out of time"). Cause: in timed voice scenes the game starts its line clock when it ASKS
+   for the voice, but the voice only starts once its data is read; when music or pictures load at the same time
+   (classroom, rooftop ...) the voice starts up to ~1.5 s late and every line of the scene shows early. The
+   Japanese text box had the same fault in the original. Fixed in the program: the clock waits while the voice
+   is still loading, then gets a 0.2 s head start (the time a subtitle picture takes to load). The developers
+   had hand-corrected seven scenes for the old behaviour (";時間補正" = time correction: ava021b rooftop,
+   ava031 178, ava035 216, ja003 sc001/sc004/sc008/sc010); with the clock fixed those corrections put the
+   lines 0.3-1 s off the voice (checked with Whisper word times), so they are commented out (same-size edits).
+   Measured in PCSX2 (classroom, rooftop, game01): ordinary lines now show within ~0.1 s of the developers'
+   planned times (before: 0.8-1.4 s early in the classroom and on the rooftop). Not changed: a line right
+   after a background change or a face's first appearance still shows 0.4-1 s late, because the game loads
+   that picture before the line (as in the original). Works the same on a real PS2 (it reads the sound
+   library's own status, no emulator tricks). Reverse: tools/timerfix.py --undo and empty SCRIPT_EDITS, then
+   tools/build.py.

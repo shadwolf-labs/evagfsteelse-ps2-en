@@ -1,6 +1,6 @@
 """Minimal MIPS (EE) disassembler for reading code around a patch site (common opcodes only).
 
-  python -X utf8 -I tools/ps2/mipsdis.py ELF START END      (addresses in hex; ELF loaded at 0x100000, file 0x1000)
+  python -X utf8 -I tools/ps2/mipsdis.py ELF START END      (addresses in hex; file offsets from the ELF program headers)
 """
 import struct
 import sys
@@ -59,11 +59,23 @@ def dis(w, a):
     return ".word 0x%08x" % w
 
 
+def file_offset(b, a):
+    """file offset of address a, from the ELF program headers (0x100000 -> 0x1000 if there are none)"""
+    if b[:4] == b"\x7fELF":
+        phoff, = struct.unpack_from("<I", b, 0x1C)
+        n, = struct.unpack_from("<H", b, 0x2C)
+        for i in range(n):
+            _, off, va, _, fs, _, _, _ = struct.unpack_from("<8I", b, phoff + i * 32)
+            if va <= a < va + fs:
+                return a - va + off
+    return a - 0x100000 + 0x1000
+
+
 def main(argv):
     b = open(argv[0], "rb").read()
     s, e = int(argv[1], 16), int(argv[2], 16)
     for a in range(s, e, 4):
-        w = struct.unpack_from("<I", b, a - 0x100000 + 0x1000)[0]
+        w = struct.unpack_from("<I", b, file_offset(b, a))[0]
         print("%08x  %08x  %s" % (a, w, dis(w, a)))
 
 

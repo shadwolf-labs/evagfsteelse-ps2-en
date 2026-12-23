@@ -2,6 +2,8 @@
 """
 Build the English test disc (test_j.iso) from the original image (never changed).
 
+Also the subtitle timing fix (tools/timerfix.py: program patch + scene-script edits).
+
 Now: every subtitle picture that has English in script/en/pics.tsv is redrawn (tools/textpic.py), LZSS-packed and
 put back into BIND.AFS; pictures without English stay Japanese. More parts (menus, system text) are added here as
 they are done.
@@ -22,6 +24,7 @@ import afs  # noqa: E402
 import lz  # noqa: E402
 import testdisc  # noqa: E402
 import textpic  # noqa: E402
+import timerfix  # noqa: E402
 
 RENDER_VERSION = "1"   # bump when textpic.py changes how pictures look
 
@@ -82,7 +85,12 @@ def main(argv):
         ui = label_entries()
         print(len(ui), "label pictures in English")
         replace.update(ui)
+    scripts = timerfix.script_entries()
+    print(len(scripts), "scene scripts with the timing corrections switched off (timerfix.py)")
+    replace.update(scripts)
     testdisc.write_disc(replace, out)
+    timerfix.apply(out)
+    print("program: subtitle clock waits for the voice (timerfix.py)")
     return 0
 
 

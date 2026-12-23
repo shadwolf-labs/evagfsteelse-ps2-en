@@ -1,6 +1,6 @@
 """(copied from ../../Evangelion 1 PSX/tools/asr.py) Speech recognition (faster-whisper-xxl, GPU), one model at a time.
   python tools/asr.py MODEL OUTDIR [--vad] file1.wav [file2.wav ...]   MODEL: large-v2 | large-v3 | large-v3-turbo | a folder .../faster-whisper-NAME
-  (anime-whisper: ..\..\Patlabor PSX\work\asr\models\faster-whisper-anime, a local copy)
+  (anime-whisper: ../../Patlabor PSX/work/asr/models/faster-whisper-anime, a local copy)
 ASR_DEVICE=cpu: run on the processor. Writes OUTDIR/<name>.srt (Japanese). Default: no voice-activity filter, so quiet lines are not skipped (but
 Whisper then invents YouTube sign-offs on music/noise); --vad: silero speech detector first (for "is it speech?").
 """
