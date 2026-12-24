@@ -6,6 +6,8 @@ by **shadwolf-labs**. It is the 2006 remake of the visual novel *Girlfriend of S
 Kirishima, transfers to Shinji's class just as a mysterious robot appears near Tokyo-3. The Special Edition
 adds new scenes about the lives of the robot's young pilots.
 
+**Also known as:** Koutetsu no Girlfriend Tokubetsu-hen. **Platform:** PlayStation 2 (PS2).
+
 **Current version: v1.0** (2026-12-22). Download it from [Releases](../../releases/latest).
 
 ## Screenshots
